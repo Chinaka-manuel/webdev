@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+/* header styling */
+header {
+  width: 100dvw;
+  min-height: 50px;
+  background-image: linear-gradient(to right, black, rgb(45, 45, 59));
+  display: flex;
+  color: bisque;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+}
+
+nav > ul {
+  display: flex;
+  list-style-type: none;
+  padding-right: 40px;
+}
+
+nav li {
+  position: relative;
+}
+
+nav a {
+  padding: 10px;
+  text-decoration: none;
+  color: bisque;
+  display: block;
+  font-size: 0.8em;
+}
+.imageName {
+  display: flex;
+}
+
+.drop {
+  position: relative;
+  padding-top: 10px;
+  font-size: 0.8em;
+}
+
+.drop:hover .drop_down {
+  display: block;
+}
+
+.drop_down {
+  position: absolute;
+  display: none;
+}
+.drop_down a {
+  padding: 5px;
+}
+
+/* section styling- hero */
+
+.hero {
+  min-height: 100dvh;
+  background: rgb(66, 62, 62) url("./multimedia/male_student.webp") no-repeat
+    bottom right fixed;
+  background-size: 50dvw 80dvh;
+  padding: 50px;
+  display: flex;
+  align-items: center;
+  color: bisque;
+}
+
+.hero_div {
+  width: 50dvw;
+ 
+}
+.hero_div > h1 {
+  font-size: 2em;
+  font-family: cursive;
+  color: beige;
+ animation: fade 5s ease-in 0s 1 alternate forwards;
+}
+
+.hero_div > h3 {
+  color: blanchedalmond;
+}
+
+.hero_div > p {
+  line-height: 20px;
+  font-size: 1em;
+  color: beige;
+}
+
+/* section styling- about */
+
+.about {
+  min-height: 100dvh;
+  background-color: rgb(25, 88, 146);
+}
+/* section styling- contact */
+
+.contact {
+  min-height: 100dvh;
+  background-color: rgb(134, 69, 46);
+}
+/* section styling- skills */
+
+.skills {
+  min-height: 100dvh;
+  background-color: rgb(165, 255, 80);
+}
+/* section styling- skills */
+
+.footer {
+  min-height: 100dvh;
+  background-color: rgb(7, 10, 3);
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    font-size: 0em;
+  }
+  to{
+    opacity: 1;
+    font-size: 2em;
+
+}
+}

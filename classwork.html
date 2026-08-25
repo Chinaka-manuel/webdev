@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .grid-container{
+            display: grid;
+            border: 1px solid;
+            margin: 100px auto;
+            grid-template-columns: repeat(4,1fr);
+            width: 200px;
+            min-height: 150px;
+            padding: 10px;
+            gap: 5px;
+            border-radius: 10px;
+            background-color: rgb(63, 53, 53);
+
+        }
+
+       
+
+        .grid-item{
+            border: 1px solid;
+            min-height: 50px;
+            text-align: center;
+            align-content: center;
+            border-radius: 5px;
+            color: blanchedalmond;
+        }
+
+        .grid-item:not(.item1):hover{
+            background-color: rgb(94, 75, 47);
+            color: gray;
+            transition: all 0.5s linear;
+            transform: scale(0.96);
+        }
+
+        .item1{
+            grid-area: 1/1/2/5;
+            text-align: right;
+            padding: 5px;
+            border: 1px solid blanchedalmond;
+            color: blanchedalmond;
+        }
+
+        .itempl{
+            grid-area:4/4/6/5;
+        }
+
+        .itemeq{
+            grid-area:6/2/7/5 ;
+            background-color: rgb(94, 75, 47);
+        }
+
+       
+
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="grid-item item1">0</div>
+        <div class="grid-item">7</div>
+        <div class="grid-item">8</div>
+        <div class="grid-item">9</div>
+        <div class="grid-item">.</div>
+        <div class="grid-item">4</div>
+        <div class="grid-item">5</div>
+        <div class="grid-item">6</div>
+        <div class="grid-item">-</div>
+        <div class="grid-item">1</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item">3</div>
+        <div class="grid-item itempl">+</div>
+        <div class="grid-item">C</div>
+        <div class="grid-item">0</div>
+        <div class="grid-item">x</div>
+        <div class="grid-item">/</div>
+        <div class="grid-item itemeq">=</div>
+
+    </div>
+</body>
+</html>

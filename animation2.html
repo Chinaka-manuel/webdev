@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation</title>
+    <style>
+        div{
+            border: 1px solid;
+            height: 200px;
+            width: 200px;
+            /* border-radius: 50%; */
+            background-color: pink;
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+
+            animation-name: animate;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-delay: 0.5s;
+            animation-iteration-count:1;
+            animation-direction: normal;
+            animation-fill-mode: both;
+        }
+
+        /* keyframe */
+        @keyframes animate{
+            from{
+                background-color:pink;
+                /* transform: translateX(0px); */
+                /* transform: rotateX(0deg); */
+                transform: translateX(0px);
+            }
+            to{
+                background-color: red;
+                /* transform: translate(100px, 100px); */
+                /* transform: rotateX(360deg) translate(100px, 100px); */
+                /* transform: rotateZ(360deg); */
+                /* transform: skew(20deg, 30deg); */
+                transform: translateX(200px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>hello</div>
+</body>
+</html>

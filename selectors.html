@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selectors and combinators</title>
+    <style>
+        /* *{
+            background-color: brown;
+        } */
+
+        p,div{
+            color: blue;
+        }
+
+        #divi,.divc,#divi2{
+            background-color: coral;
+        }
+
+        input[name]{
+            background-color: aqua;
+        }
+        input[name='password']{
+            background-color: yellow;
+        }
+        /* child combinator */
+        /* .divi3>p{
+            background-color: red;
+        } */
+
+        /* decendant combinator */
+        .divi3 + p{
+            background-color: red;
+        }
+
+        div + p{
+            color: rgb(180, 203, 50);
+        }
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <!-- selectors and combinators -->
+    <!-- selectors:
+     1. Universal selector (*)
+     2. Type selector (element selector)
+     3. Class selector (.)
+     4. ID selector (#)
+     5. Grouping selector (,)
+     6. Attribute selector
+     a. selecting attribute name 
+     b. selecting attribute name and value
+
+
+     combinators: css combinators show relationship between one element and another 
+      
+     
+    1. Child selector (>)
+    2. Descendant selector (space)
+  
+    3. Adjacent sibling combinator (+)
+    4. General sibling combinator (~) -->
+
+
+    <h1>Hello world</h1>
+    <p>Love coding</p>
+    <div id="divi">woooow</div>
+    <div class="divc">woooow</div>
+    <p>para</p>
+    <div id="divi2">woooow</div>
+    <input type="password" id="" name="password"> <br>
+    <input type="text" name="text" id="">
+
+    <div class="divi3">
+        <h1>heading1</h1>
+        <p>para</p>
+        <p>para</p>
+        <div>
+            <p>para 2</p>
+        </div>
+    </div>
+
+    <p>paragraph</p>
+    <p>paragraph</p>
+    <p>paragraph</p>
+  
+
+
+
+</body>
+</html>

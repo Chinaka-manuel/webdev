@@ -1,0 +1,25 @@
+
+        h2{
+            color: rgb(100,140,200); 
+            text-align: center;
+            background-color:#9b8955;
+        }
+
+        p{
+            color:rgba(0, 0, 255, 0.185);
+            background-color: cornsilk;
+            text-align: right;
+        }
+
+        #para2{
+            color:hsl(50, 46%, 26%);
+            background-color:black;
+            text-align: center;
+        }
+
+        .classy{
+            font-size: 32px;
+            background-color: aquamarine;
+            color: hsla(50, 29%, 80%, 0.575);
+        }
+

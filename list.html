@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling list in css</title>
+    <style>
+        ul{
+            /* list-style-type: upper-roman; */
+            /* list-style-type: upper-alpha; */
+            /* list-style-type: lower-alpha; */
+            /* list-style-type: lower-roman; */
+            list-style-image: url('./multimedia/listIcon.png');
+
+        }
+
+        #home{
+            color: red;
+            list-style-image: url('./multimedia/homeIcon.png');
+        }
+        #about{
+            color: blue;
+            list-style-image: url('./multimedia/aboutIcon.png');
+        }
+        #contact{
+            color: green;
+            list-style-image: url('./multimedia/contactIcon.png');
+        }
+        #signup{
+            color: orange;
+            list-style-image: url('./multimedia/signupIcon.png');
+        }
+    </style>
+
+</head>
+<body>
+    <ul>
+        <li id="home">Home</li>
+        <li id="about">About</li>
+        <li id="contact">Contact</li>
+        <li id="signup">sign up</li>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navigation bar with flex</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header {
+           min-height:40px;
+           background-image: linear-gradient(90deg, #202022, #433f6d);
+           color: #fff;
+           display: flex;
+           justify-content: space-around;
+           align-items: center;
+
+        }
+
+        ul{
+            display: flex;
+            list-style-type: none;
+            
+        }
+
+        header a{
+            text-decoration: none;
+            color: #bbd199;
+            padding: 10px;
+            display: block;
+           
+        }
+
+        header a:hover{
+            color: #c5914d;
+            border-bottom: 2px solid #c5914d;
+            transition:all 0.5s ease-in-out;
+           
+        }
+
+        .logo{
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <header> 
+        <div class="logo">
+            <img src="./multimedia/men_shoe_2.png" alt="logo" width="50px" height="50px">
+            <h3>My Site</h3>
+        </div>
+       
+        <nav>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>

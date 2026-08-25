@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* ul>li:first-child{
+            color: yellow;
+        }
+        ul>li:last-child{
+            color:blue;
+        }
+
+        ul > li:nth-child(3){
+            color: darkred;
+        } */
+
+        ul > .classy:not(.classy2){
+            color: blue;
+        }
+
+        /* input[type="password"]:focus{
+            background-color: rgba(128, 0, 70, 0.284);
+            color: wheat;
+        } */
+        input:focus{
+            background-color: rgba(128, 0, 70, 0.284);
+            color: wheat;
+        }
+
+        /* .classy{
+            list-style-type: ;
+        } */
+        .classy1::before{
+            content: url('./multimedia/listIcon.png');
+        }
+        .classy1::after{
+            content: url('./multimedia/listIcon.png');
+        }
+
+        ::selection{
+            background-color: rgba(128, 0, 70, 0.284);
+            color: wheat;
+        }
+
+        ::marker{
+            color: yellow;
+        }
+
+
+        .para1::first-line{
+            color: blue;
+
+        }
+        .para1::first-letter{
+            color: red;
+            font-size: 32px
+
+        }
+
+    </style>
+</head>
+<body>
+    <h1>pseudo class</h1>
+    <!-- 1. first child
+    2. last child
+    3. nth child
+    4. not
+    5. focus -->
+    <ul>
+        <li class="classy">list1</li>
+        <li class="classy classy2">list2</li>
+        <li class="classy">list3</li>
+        <li class="classy">list4</li>
+    </ul>
+
+    <input type="text" name="" id="">
+    <input type="password" name="" id="">
+
+
+    <!-- psuedo Element -->
+     <!-- 1. Before
+     2. After
+     3. selection
+     4. Marker 
+     5. firstline
+     6. first letter-->
+
+
+    <ol>
+        <li class="classy classy1">Home</li>
+        <li class="classy classy2">About</li>
+        <li class="classy classy3">Contact</li>
+        <li class="classy classy4">Signup</li>
+    </ol>
+
+    <p class="para1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti nobis aspernatur error hic eaque perferendis suscipit. Natus atque, rem dignissimos cum ex vel excepturi. Voluptate dolore quis officia nam voluptatibus!</p>
+
+
+</body>
+</html>
